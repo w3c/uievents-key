@@ -185,26 +185,26 @@ path: stylesheet-extra.include
 			all non-control whitespace Unicode characters are considered to
 			be valid [=key strings=].
 			
-			* KEY_NOLINK{&#x0020} = UNI{U+0020} Space
+			* KEY_NOLINK{&#x0020;} = UNI{U+0020} Space
 
-			* KEY_NOLINK{&#x00a0} = UNI{U+00A0} No-Break Space
+			* KEY_NOLINK{&#x00a0;} = UNI{U+00A0} No-Break Space
 			
-			* KEY_NOLINK{&#x2009} = UNI{U+2009} Thin Space
+			* KEY_NOLINK{&#x2009;} = UNI{U+2009} Thin Space
 
-			* KEY_NOLINK{&#x3000} = UNI{U+3000} Ideographic Space
+			* KEY_NOLINK{&#x3000;} = UNI{U+3000} Ideographic Space
 		</div>
 
 		<div class="example">
 			The following are some examples of [=key strings=] with [=combining characters=]:
 		
-			* KEY_NOLINK{&#x00f4} = UNI{U+00F4}
-				(NOT "o" + " &#x0302" (UNI{U+006F} UNI{U+0302})
+			* KEY_NOLINK{&#x00f4;} = UNI{U+00F4}
+				(NOT "o" + " &#x0302;" (UNI{U+006F} UNI{U+0302})
 				because pre-composed characters must be used if available)
 
-			* KEY_NOLINK{&#x1e0d&#x0307} = UNI{U+1E0D} + UNI{U+0307}
-				(NOT "d" + " &#x0323" + " &#x0307" (UNI{U+0064} UNI{U+0323} UNI{U+0307})
+			* KEY_NOLINK{&#x1e0d;&#x0307;} = UNI{U+1E0D} + UNI{U+0307}
+				(NOT "d" + " &#x0323;" + " &#x0307;" (UNI{U+0064} UNI{U+0323} UNI{U+0307})
 				because precomposed characters must be used if available,
-				and NOT "&#x1e0b" + " &#x0323" (UNI{U+1E0B} UNI{U+0323})
+				and NOT "&#x1e0b;" + " &#x0323;" (UNI{U+1E0B} UNI{U+0323})
 				because accents must be ordered before substituting with a precomposed version)
 		</div>
 		
@@ -248,7 +248,7 @@ path: stylesheet-extra.include
 			1. Else, if the key event has any modifier keys other than [=glyph modifier keys=], then
 
 				1. Set |key| to the [=key string=] that would have been generated
-					by this event if it had been typed with all modifer keys removed
+					by this event if it had been typed with all modifier keys removed
 					except for [=glyph modifier keys=].
 
 			1. Return |key| as the [=key attribute value=] for this key event.
@@ -865,7 +865,7 @@ path: stylesheet-extra.include
 
 <h2 id="security">Security Considerations</h2>
 
-	The <a href="https://www.w3.org/TR/security-privacy-questionnaire/">Security and Privacy Self-Review Questionairre</a>
+	The <a href="https://www.w3.org/TR/security-privacy-questionnaire/">Security and Privacy Self-Review Questionnaire</a>
 	has been completed with the following notes:
 	
 	* <em>2.1 What information might this feature expose to Web sites or other parties, and for what purposes is that exposure necessary?</em>:
@@ -881,7 +881,7 @@ path: stylesheet-extra.include
 	
 <h2 id="privacy">Privacy Considerations</h2>
 
-	The <a href="https://www.w3.org/TR/security-privacy-questionnaire/">Security and Privacy Self-Review Questionairre</a>
+	The <a href="https://www.w3.org/TR/security-privacy-questionnaire/">Security and Privacy Self-Review Questionnaire</a>
 	has been completed with the following notes:
 	
 	* <em>2.6 Do the features in your specification expose information about the underlying platform to origins?</em>:
