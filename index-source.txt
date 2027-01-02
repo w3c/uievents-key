@@ -744,7 +744,7 @@ path: stylesheet-extra.include
 			KEY_OPT ClosedCaptionToggle	Toggle the display of Closed Captions. (VK_CC, KEYCODE_CAPTIONS)
 			KEY_OPT Dimmer				Adjust brightness of device, by toggling between or cycling through states. (VK_DIMMER)
 			KEY_OPT DisplaySwap			Swap video sources. (VK_DISPLAY_SWAP)
-			KEY_OPT DVR					Select Digital Video Rrecorder. (KEYCODE_DVR)
+			KEY_OPT DVR					Select Digital Video Recorder. (KEYCODE_DVR)
 			KEY_OPT Exit				Exit the current application. (VK_EXIT)
 			KEY_OPT FavoriteClear0		Clear program or content stored as favorite 0. (VK_CLEAR_FAVORITE_0)
 			KEY_OPT FavoriteClear1		Clear program or content stored as favorite 1. (VK_CLEAR_FAVORITE_1)
@@ -836,7 +836,7 @@ path: stylesheet-extra.include
 			KEY_DUP_OPT MediaTrackNext		Seek to next media or program track. (VK_TRACK_NEXT)
 			KEY_DUP_OPT MediaTrackPrevious	Seek to previous media or program track. (VK_TRACK_PREV)
 			KEY_DUP_OPT Power				Toggle power state. (VK_POWER)
-			KEY_DUP Unidentified			This key value is used when an implementations is unable to identify another key value, due to either hardware, platform, or software constraints. (VK_UNDEFINED)
+			KEY_DUP Unidentified			This key value is used when an implementation is unable to identify another key value, due to either hardware, platform, or software constraints. (VK_UNDEFINED)
 		END_KEY_TABLE
 
 <h2 id="accessibility">Accessibility</h2>
